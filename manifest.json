@@ -1,6 +1,6 @@
 {
-  "Product": "BSyncc",
-  "Hardware": "ESP32-S3-WROOM-1-N16R8",
+  "project": "BSyncc",
+  "hardware": "ESP32-S3-WROOM-1-N16R8",
   "version": "1.3.3",
   "minimum_version": "1.3.0",
   "mandatory": false,
