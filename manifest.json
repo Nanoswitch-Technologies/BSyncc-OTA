@@ -1,8 +1,8 @@
 {
   "project": "BSyncc",
   "hardware": "ESP32-S3-WROOM-1-N16R8",
-  "version": "1.3.0",
-  "minimum_version": "1.2.0",
+  "version": "1.3.1",
+  "minimum_version": "1.2.1",
   "mandatory": false,
   "ota_url": "https://github.com/Nanoswitch-Technologies/BSyncc-OTA/releases/download/v1.3.0/BSyncc_v1.3.0.ota",
   "sha256": "3e89d01f87bd0b98d5a078e13e134be43cc473d7c88dc854881a09d5a9c90340",
