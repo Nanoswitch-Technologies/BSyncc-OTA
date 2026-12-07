@@ -5,7 +5,7 @@
   "minimum_version": "1.2.0",
   "mandatory": false,
   "ota_url": "https://github.com/Nanoswitch-Technologies/BSyncc-OTA/releases/download/v1.3.0/BSyncc_v1.3.0.ota",
-  "sha256": "PENDING",
-  "size": 0,
+  "sha256": "3e89d01f87bd0b98d5a078e13e134be43cc473d7c88dc854881a09d5a9c90340",
+  "size": 1006688,
   "release_notes": "BSyncc v1.3.0 introduces over-the-air firmware update capability."
 }
