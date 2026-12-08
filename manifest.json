@@ -4,7 +4,7 @@
   "version": "1.3.3",
   "minimum_version": "1.3.1",
   "mandatory": false,
-  "ota_url": "https://github.com/Nanoswitch-Technologies/BSyncc-OTA/releases/download/v1.3.3/BSyncc_v1.3.3.ota",
+  "ota_url": "https://pub-0d4fde1d525f44cea02e35ec64f189c8.r2.dev/BSyncc_v1.3.3.ota",
   "sha256": "1ffcb4a36e19c0f104e7ee291916ccc87cdd978778ff7b6714404b3910df359e",
   "size": 1103591,
   "release_notes": "BSyncc v1.3.3 introduces hardware-based Board Serial identification using the ESP32-S3's 128-bit factory UID, corrects MAC address retrieval in boot diagnostics, and updates the firmware version identifier."
